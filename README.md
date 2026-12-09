@@ -23,7 +23,7 @@ Zenn に同期されるのは `articles/`、`books/`、`images/` の 3 つだけ
 
 | 種別 | slug | タイトル | 状態 | 企画 |
 |---|---|---|---|---|
-| book | `linear101-book` | Linear 入門 | 下書き公開 | [planning/books/linear](planning/books/linear/outline.md) |
+| book | `linear101-book` | Linear 入門 | 公開 | [planning/books/linear](planning/books/linear/outline.md) |
 
 状態は「企画中 → 執筆中 → 下書き公開 → 公開」で書く。
 
