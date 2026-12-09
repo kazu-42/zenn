@@ -1,0 +1,23 @@
+title: "Linear 入門"
+summary: "プロジェクト管理ツール Linear の基本機能と設計思想（The Linear Method）を、公式ドキュメントをもとに日本語で紹介する入門書です。Scrum、Jira、Backlog との用語の違いも整理します。"
+topics: ["linear", "projectmanagement", "scrum", "agile"]
+published: false
+price: 0
+toc_depth: 2
+chapters:
+  - introduction
+  - what-is-linear
+  - linear-method
+  - terminology-map
+  - workspace-and-team
+  - issue-and-status
+  - priority-label-estimate
+  - cycle-vs-sprint
+  - project-milestone-initiative
+  - triage
+  - views-filters-inbox
+  - github-slack
+  - migration
+  - paid-features
+  - faq
+  - glossary-and-closing

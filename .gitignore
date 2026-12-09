@@ -1,0 +1,9 @@
+node_modules
+.DS_Store
+
+# Secrets
+.env
+.env.*
+
+# Unredacted screenshots / private material. Never commit.
+_private/

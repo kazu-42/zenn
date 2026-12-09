@@ -1,0 +1,25 @@
+{
+  "plugins": {},
+  "filters": {
+    "comments": true,
+    "allowlist": {
+      "allow": [
+        "/^:::.*$/m",
+        "/<!-- FB:.*?-->/"
+      ]
+    }
+  },
+  "rules": {
+    "preset-ja-technical-writing": {
+      "sentence-length": {
+        "max": 100
+      },
+      "no-exclamation-question-mark": false,
+      "ja-no-weak-phrase": true,
+      "no-doubled-joshi": {
+        "strict": false
+      }
+    },
+    "@textlint-ja/preset-ai-writing": true
+  }
+}
