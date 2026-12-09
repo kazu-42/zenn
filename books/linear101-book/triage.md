@@ -17,8 +17,6 @@ Triage を有効にした Team では、次の Issue が Backlog に直接積ま
 
 ## 届いた Issue のさばき方
 
-Triage の Issue を開いたら、次の 4 つの操作のどれかを選びます。
-
 | 操作 | 意味 | 結果 |
 |---|---|---|
 | **Accept** | 受け入れる | Team の Workflow に入る |
@@ -26,10 +24,10 @@ Triage の Issue を開いたら、次の 4 つの操作のどれかを選びま
 | **Mark as duplicate** | 重複として処理する | 既存の Issue にまとめられ、Canceled カテゴリのステータスになる |
 | **Snooze** | いったん保留する | 決めた時刻まで、または新しい動きがあるまで一覧から隠れる |
 
+Triage の Issue を開くと、右上にこの 4 つの操作ボタンが並びます。`Decline` では断った理由をコメントで残せ、`Mark as duplicate` では添付ファイルや顧客からの要望がまとめ先の Issue に移ります。判断材料が足りないときは、作成者に確認しつつ `Snooze` で保留します（Snooze した Issue は既定でほかのメンバーの一覧からも隠れます）。Business 以上のプランでは、左側に `Triage Intelligence` による Label や類似 Issue の提案も表示されます。
+
 ![Triage の詳細画面](/images/linear101-book/triage-actions.png)
 *Triage の詳細画面。右上に 4 操作ボタン、左に Business 以上の Triage Intelligence の提案が出る*
-
-`Decline` では断った理由をコメントで残せ、`Mark as duplicate` では添付ファイルや顧客からの要望がまとめ先の Issue に移ります。判断材料が足りないときは、作成者に確認しつつ `Snooze` で保留します（Snooze した Issue は既定でほかのメンバーの一覧からも隠れます）。
 <!-- TODO: 要確認 重複として処理した Issue のステータス名（Triage のページは Canceled の status type、Issue properties のページは Duplicate ステータスと書いている） -->
 
 ## Backlog を小さく保つ

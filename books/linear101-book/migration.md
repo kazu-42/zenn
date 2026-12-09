@@ -4,9 +4,6 @@ title: "ほかのツールから移行する"
 
 Linear には、Jira、GitHub Issues、Asana、Shortcut、Linear から Issue を取り込む公式のインポーターがあります。インポートを実行できるのは Admin だけで、設定の `Import/Export` から移行元を選びます。
 
-![公式インポーターの対応ツール](/images/linear101-book/import-migration.png)
-*公式インポーターが対応する主な移行元ツール（出典: Linear 公式ドキュメント）*
-
 | 移行元 | 方法 | 公式ドキュメント |
 |---|---|---|
 | Jira | 専用のインポーター（API か CSV） | [Jira importer](https://linear.app/docs/jira-to-linear) |

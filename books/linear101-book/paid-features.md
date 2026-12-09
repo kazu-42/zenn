@@ -15,18 +15,14 @@ Linear の基本機能（Issue、Project、Cycle、Initiative、Triage、GitHub�
 
 ## Basic: チームの本番運用を始める
 
-Free プランは Issue が 250 件まで、かつメンバー全員が Admin になります。**Basic** に上げると件数や容量の上限が外れ、Admin と Member のロールも分けられるため、日々の開発をそのまま本番運用へ乗せられます。
-
 | 機能・変化 | できること |
 |---|---|
 | **Issue 数・ファイル容量の無制限化** | 件数制限を気にせず継続運用できる（Team は 5 つまで） |
 | **Admin / Member のロール分離** | 設定を触れる管理者と通常メンバーを分けられる |
 
+Free プランは Issue が 250 件まで、かつメンバー全員が Admin になります。**Basic** に上げると件数や容量の上限が外れ、Admin と Member のロールも分けられるため、日々の開発をそのまま本番運用へ乗せられます。
+
 ## Business: 社内の依頼窓口から分析まで一気通貫で回す
-
-**Business** は、開発チーム内だけの管理から一歩進み、他部署からの依頼受付・Triage の自動化・数値による振り返りまで Linear 上で完結させるためのプランです。
-
-Slack にバラバラと飛んでくるバグ報告や相談を **Linear Asks** で Triage に集め、**Triage Intelligence** や自動ルールで振り分けられます。さらに、進捗や成果を **Insights** で追えるようになります。開発者が手動の仕分けや進捗集計に取られていた時間を減らし、複数チームでの運用を回しやすくする機能群がここで揃います。
 
 | 機能 | できること | 世界のチームでの使われ方 |
 |---|---|---|
@@ -37,8 +33,12 @@ Slack にバラバラと飛んでくるバグ報告や相談を **Linear Asks** 
 | **Private teams** / **Guest** | メンバー以外に見えない非公開 Team と、招待された Team だけに入れるアカウント（通常と同料金） | — |
 | **その他の追加機能** | GitHub リポジトリについて Linear Agent に質問できる **Code Intelligence**、**Sub-team**、Zendesk・Intercom 連携 | — |
 
+**Business** に上げると、開発チーム内だけの管理から一歩進み、他部署からの依頼受付と仕分けを自動化できるようになります。Slack に飛んでくるバグ報告や相談を **Linear Asks** で Triage に集め、**Triage Intelligence** が既存 Issue と照合して重複候補や理由を提示します。
+
 ![Triage Intelligence](/images/linear101-book/triage-intelligence.png)
 *Triage Intelligence の重複提案。類似理由を示し Mark as duplicate できる（出典: Linear 公式ドキュメント）*
+
+さらに **Insights** を使うと、担当者やステータス・Label ごとの Issue 件数や完了までの時間をグラフと表でそのまま集計できます。スプレッドシートへ手作業で書き出していた振り返りを Linear 上で完結させられるようになります。
 
 ![Insights](/images/linear101-book/insights.png)
 *Insights の分析画面。担当者やステータス別に Issue 件数や内訳をグラフと表で集計できる（出典: Linear 公式ドキュメント）*
@@ -47,8 +47,6 @@ Slack にバラバラと飛んでくるバグ報告や相談を **Linear Asks** 
 
 ## Enterprise: 全社規模の統制と横断的な可視化
 
-チーム数が増え、情シスや経営層が関わる規模になると必要になるのが **Enterprise** です。ID プロバイダーとつないで入退社時のアカウント管理やアクセス統制を自動化し、複数部門の状況を 1 画面で俯瞰できるようになります。
-
 | 機能 | できること | 世界のチームでの使われ方 |
 |---|---|---|
 | **Dashboards** | 複数の Team や Project の Insights を 1 ページに並べて比較する | [Zalando](https://linear.app/customers/zalando) は移行前の試験導入で、リーダーが Dashboards とビューを見比べて同じ作業を多角的に確認した |
@@ -56,13 +54,11 @@ Slack にバラバラと飛んでくるバグ報告や相談を **Linear Asks** 
 | **Audit log** | 90 日分の操作履歴を記録する（Workspace owner のみ閲覧可） | — |
 | **その他の追加機能** | **Sub-initiative**、IP アドレスによるアクセス制限 | — |
 
+チーム数が増え、情シスや経営層が関わる規模になると必要になるのが **Enterprise** です。ID プロバイダーとつないで入退社時のアカウント管理やアクセス統制を自動化し、複数部門の状況を 1 画面で俯瞰できるようになります。
+
 <!-- TODO: 要確認 SAML、SCIM、監査ログを使っている公式の顧客事例 -->
 
 ## AI 機能と AI クレジット: 整理から実装までエージェントに任せる
-
-Linear の AI 機能の多くは Free プランから追加料金なしで使えます。チャットやコメントから **Linear Agent** に Issue の検索・要約・作成を頼め、**MCP サーバー**経由で Claude などからも Issue を読み書きできます。画面を開いて手で調べる手間を減らせるのが大きな変化です。
-
-さらに **Cloud coding agent** や **Automations** を使うと、Issue の内容をもとにコードを書いて PR を作るところまでエージェントに任せられます。この 2 つだけ、Workspace 全体で共有する前払い残高の **AI クレジット**（$10 以上から購入、12 か月で失効）を消費します。
 
 | 機能 | 使えるプラン | 費用 | 世界のチームでの使われ方 |
 |---|---|---|---|
@@ -73,7 +69,9 @@ Linear の AI 機能の多くは Free プランから追加料金なしで使え
 | **Cloud coding agent** | すべて | AI クレジット | コードを書いて PR を作成する |
 | **Automations** | すべて | AI クレジット | エージェントの作業を自動で実行する |
 
-`Linear Agent` は 2026 年 3 月に発表された Linear 組み込みの AI エージェントです（[changelog](https://linear.app/changelog/2026-03-24-introducing-linear-agent)）。AI クレジットを使わない限り、追加費用はかかりません。
+Linear の AI 機能の多くは Free プランから追加料金なしで使えます。チャットやコメントから **Linear Agent** に Issue の検索・要約・作成を頼め、**MCP サーバー**経由で Claude などからも読み書きできます。Linear Agent は 2026 年 3 月に発表されました（[changelog](https://linear.app/changelog/2026-03-24-introducing-linear-agent)）。
+
+さらに **Cloud coding agent** や **Automations** を使うと、Issue の内容をもとにコードを書いて PR を作るところまでエージェントに任せられます。この 2 つだけ、Workspace 全体で共有する前払い残高の **AI クレジット**（$10 以上から購入、12 か月で失効）を消費します。AI クレジットを使わない限り、追加費用はかかりません。
 
 ## 公式ドキュメント
 

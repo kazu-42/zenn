@@ -25,6 +25,8 @@ Linear の用語と、Scrum Guide、Jira、Backlog で近い役割のものを�
 | `Views` | — | フィルター、ボード | — |
 | `Timeline` | — | ロードマップ | ガントチャート |
 
+左のサイドバー上部には Workspace 全体の `Initiatives`・`Projects`・`Views`・`Teams` が並びます。その下の各 Team の中に `Triage`・`Issues`・`Cycles`・`Projects`・`Views` が入ります。
+
 ![サイドバーと Teams](/images/linear101-book/teams-page.png)
 *サイドバーの階層と Teams 一覧。Team の下に Triage・Issues・Cycles などが並ぶ（出典: Linear 公式ドキュメント）*
 

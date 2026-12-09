@@ -12,9 +12,7 @@ The Linear Method では、ユーザーストーリー形式（「〜として�
 
 ## ステータスは自由、5 つのカテゴリは固定
 
-Team を作ると、既定で 5 つのステータスが用意されます。
-
-| ステータス | 意味 | カテゴリ（固定） |
+| 既定のステータス | 意味 | カテゴリ（固定） |
 |---|---|---|
 | **Backlog** | いつかやる | Backlog |
 | **Todo** | やることが決まった | Unstarted |
@@ -22,14 +20,12 @@ Team を作ると、既定で 5 つのステータスが用意されます。
 | **Done** | 完了 | Completed |
 | **Canceled** | 取りやめ | Canceled |
 
-どのステータスも、この 5 つのカテゴリ（`Backlog` → `Unstarted` → `Started` → `Completed` / `Canceled`）のどれかに属します。
+どのステータスも、この 5 つのカテゴリ（`Backlog` → `Unstarted` → `Started` → `Completed` / `Canceled`）のどれかに属します。各カテゴリ内のステータスは、名前・色・数・並び順を Team ごとに自由に変えられます（各カテゴリに 1 つ以上必要）。
 
-各カテゴリ内のステータスは、名前・色・数・並び順を Team ごとに自由に変えられます（各カテゴリに 1 つ以上必要）。一方で 5 つのカテゴリの骨格を固定しているため、Team ごとにステータス名が違っても「着手済みか」「完了か」の判定がぶれません。また、Scrum の Product Backlog が独立した一覧なのに対し、Linear の Backlog はステータスの 1 カテゴリとして扱われます。
+5 つのカテゴリの骨格を固定しているため、Team ごとにステータス名が違っても「着手済みか」「完了か」の判定がぶれません。また、Scrum の Product Backlog が独立した一覧なのに対し、Linear の Backlog はステータスの 1 カテゴリとして扱われます。このほか、Team の外から来た Issue をいったん受ける **Triage**（第 10 章）や、重複として処理した Issue が自動で移る **Duplicate** といった組み込みステータスがあります。
 
 ![Issue statuses](/images/linear101-book/workflow-statuses.png)
 *Team 設定の Issue statuses。Backlog・Unstarted・Started などのカテゴリごとに並ぶ（出典: Linear 公式ドキュメント）*
-
-このほか、Team の外から来た Issue をいったん受ける **Triage**（第 10 章）や、重複として処理した Issue が自動で移る **Duplicate** といった組み込みステータスがあります。
 
 ## Sub-issue で 1 つの作業を分ける
 
