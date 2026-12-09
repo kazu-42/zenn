@@ -36,8 +36,8 @@ Cycle には Sprint Goal の専用欄がなく、Sprint Planning や Daily Scrum
 
 開始前の Cycle には、直近 3 回の実績から見積もる `Capacity`（Velocity に相当）が表示されます。開始後はサイドバーに進み具合のグラフが出ます。
 
-![Cycles の進み具合](/images/linear101-book/cycle-progress.png)
-*All cycles の画面。Upcoming・Current・Completed の Cycle と進捗グラフが一覧できる（出典: Linear 公式ドキュメント）*
+![Cycle の進み具合](/images/linear101-book/cycle-progress.png)
+*Cycle の進み具合画面。Capacity に対する割合と Scope・Started・Completed の推移を確認できる*
 
 ## 公式ドキュメント
 

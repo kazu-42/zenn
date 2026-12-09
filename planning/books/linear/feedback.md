@@ -8,6 +8,8 @@
 
 ## 対応済み
 
+- [x] 第 8 章 Cycle の進捗グラフ画像を差し替え → 2026-12-09 `cycle-progress.png` を提供された Cycle 一覧・進捗グラフ画像へ差し替え、キャプションも合わせた
+
 - [x] 第 14 章に公式画像 2 枚を追加 → 2026-12-09 `insights.png` と `triage-intelligence.png` を取得し、Business 節へ埋め込んだ
 
 - [x] 第 10 章 Triage に自前スクショを追加 → 2026-12-09 元画像は `_private/` へ退避した。社内情報と個人名にモザイク、2 か所に赤枠を付けて `triage-actions.png` として配置した
