@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="756" viewBox="0 0 1440 756">
+<defs>
+<marker id="arr-475569" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569" /></marker>
+<marker id="arr-d97706" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d97706" /></marker>
+<marker id="arr-64748b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#64748b" /></marker>
+</defs>
+<rect x="0" y="0" width="1440" height="756" rx="0" ry="0" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" />
+<text fill="#0f172a" font-size="26" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="start"><tspan x="36" y="47.9">The new Linear（Linear system）全体像</tspan></text>
+<text fill="#475569" font-size="14" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="500" text-anchor="start"><tspan x="36" y="72.9">Orbit 2026 で発表された 4 段階の開発フロー（Intake → Plan → Build → Review）と共通コンテキスト層・自動化層の構造</tspan></text>
+<rect x="32" y="96" width="1376" height="444" rx="16" ry="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+<text fill="#334155" font-size="15" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="start"><tspan x="54" y="127.8">Shared foundation for context（共通コンテキスト基盤）</tspan></text>
+<rect x="520" y="110" width="71" height="26" rx="6" ry="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+<text fill="#334155" font-size="12" font-family="'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-weight="600" text-anchor="middle"><tspan x="555.5" y="127.7">Teams</tspan></text>
+<rect x="601" y="110" width="107" height="26" rx="6" ry="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+<text fill="#334155" font-size="12" font-family="'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-weight="600" text-anchor="middle"><tspan x="654.5" y="127.7">Documents</tspan></text>
+<rect x="718" y="110" width="125" height="26" rx="6" ry="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+<text fill="#334155" font-size="12" font-family="'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-weight="600" text-anchor="middle"><tspan x="780.5" y="127.7">Initiatives</tspan></text>
+<rect x="853" y="110" width="98" height="26" rx="6" ry="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+<text fill="#334155" font-size="12" font-family="'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-weight="600" text-anchor="middle"><tspan x="902.0" y="127.7">Projects</tspan></text>
+<rect x="961" y="110" width="80" height="26" rx="6" ry="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+<text fill="#334155" font-size="12" font-family="'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', monospace" font-weight="600" text-anchor="middle"><tspan x="1001.0" y="127.7">Issues</tspan></text>
+<rect x="56" y="154" width="304" height="362" rx="14" ry="14" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.8" />
+<rect x="72" y="170" width="118" height="30" rx="6" ry="6" fill="#0284c7" stroke="#0284c7" stroke-width="1" />
+<text fill="#ffffff" font-size="14" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="middle"><tspan x="131.0" y="190.5">1. Intake</tspan></text>
+<text fill="#475569" font-size="13" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="600" text-anchor="start"><tspan x="202" y="189.0">顧客の声を集約</tspan></text>
+<rect x="72" y="216" width="272" height="282" rx="10" ry="10" fill="#ffffff" stroke="#7dd3fc" stroke-width="1.4" />
+<text fill="#0f172a" font-size="19" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="start"><tspan x="88" y="255.5">Signals</tspan></text>
+<rect x="268" y="236" width="60" height="24" rx="6" ry="6" fill="#e0f2fe" stroke="#e0f2fe" stroke-width="1" />
+<text fill="#0369a1" font-size="11" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="middle"><tspan x="298.0" y="252.3">Beta</tspan></text>
+<text fill="#334155" font-size="13.5" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="500" text-anchor="start"><tspan x="88" y="296.4">サポート・営業チャネルから</tspan><tspan x="88" y="318.7">社内外の要望を集約し、</tspan><tspan x="88" y="341.0">次に作るべき課題を抽出</tspan></text>
+<line x1="364" y1="335.0" x2="390" y2="335.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arr-475569)" />
+<rect x="394" y="154" width="304" height="362" rx="14" ry="14" fill="#eef2ff" stroke="#a5b4fc" stroke-width="1.8" />
+<rect x="410" y="170" width="118" height="30" rx="6" ry="6" fill="#4f46e5" stroke="#4f46e5" stroke-width="1" />
+<text fill="#ffffff" font-size="14" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="middle"><tspan x="469.0" y="190.5">2. Plan</tspan></text>
+<text fill="#475569" font-size="13" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="600" text-anchor="start"><tspan x="540" y="189.0">仕様と計画を構造化</tspan></text>
+<rect x="410" y="216" width="272" height="282" rx="10" ry="10" fill="#ffffff" stroke="#a5b4fc" stroke-width="1.4" />
+<text fill="#0f172a" font-size="19" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="start"><tspan x="426" y="255.5">Documents</tspan></text>
+<rect x="606" y="236" width="60" height="24" rx="6" ry="6" fill="#dcfce7" stroke="#dcfce7" stroke-width="1" />
+<text fill="#166534" font-size="11" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="middle"><tspan x="636.0" y="252.3">提供中</tspan></text>
+<text fill="#334155" font-size="13.5" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="500" text-anchor="start"><tspan x="426" y="296.4">仕様・PRD・全社 Wiki を統合</tspan><tspan x="426" y="318.7">1 秒未満で開く Markdown</tspan><tspan x="426" y="341.0">MCP / 自動更新で腐らない</tspan></text>
+<line x1="702" y1="335.0" x2="728" y2="335.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arr-475569)" />
+<rect x="732" y="154" width="304" height="362" rx="14" ry="14" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.8" />
+<rect x="748" y="170" width="118" height="30" rx="6" ry="6" fill="#7c3aed" stroke="#7c3aed" stroke-width="1" />
+<text fill="#ffffff" font-size="14" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="middle"><tspan x="807.0" y="190.5">3. Build</tspan></text>
+<text fill="#475569" font-size="13" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="600" text-anchor="start"><tspan x="878" y="189.0">複数エージェントで実装</tspan></text>
+<rect x="748" y="216" width="272" height="134" rx="10" ry="10" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.4" />
+<text fill="#0f172a" font-size="16" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="start"><tspan x="762" y="246.7">Workbench</tspan></text>
+<rect x="946" y="230" width="58" height="22" rx="6" ry="6" fill="#ede9fe" stroke="#ede9fe" stroke-width="1" />
+<text fill="#6d28d9" font-size="11" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="middle"><tspan x="975.0" y="245.3">Beta</tspan></text>
+<text fill="#334155" font-size="13" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="500" text-anchor="start"><tspan x="762" y="280.0">全エージェント向けクラウド IDE</tspan><tspan x="762" y="300.1">外部クラウド・ローカルも統合</tspan></text>
+<rect x="748" y="362" width="272" height="134" rx="10" ry="10" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.4" />
+<text fill="#0f172a" font-size="16" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="start"><tspan x="762" y="392.7">Linear Code</tspan></text>
+<rect x="946" y="376" width="58" height="22" rx="6" ry="6" fill="#dcfce7" stroke="#dcfce7" stroke-width="1" />
+<text fill="#166534" font-size="11" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="middle"><tspan x="975.0" y="391.3">提供中</tspan></text>
+<text fill="#334155" font-size="13" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="500" text-anchor="start"><tspan x="762" y="426.0">Issue 文脈で実装・ブラウザ検証</tspan><tspan x="762" y="446.1">BYOK で既存 API 契約を利用</tspan></text>
+<line x1="1040" y1="335.0" x2="1066" y2="335.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arr-475569)" />
+<rect x="1070" y="154" width="304" height="362" rx="14" ry="14" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.8" />
+<rect x="1086" y="170" width="118" height="30" rx="6" ry="6" fill="#059669" stroke="#059669" stroke-width="1" />
+<text fill="#ffffff" font-size="14" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="middle"><tspan x="1145.0" y="190.5">4. Review</tspan></text>
+<text fill="#475569" font-size="13" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="600" text-anchor="start"><tspan x="1216" y="189.0">意図と品質を検証</tspan></text>
+<rect x="1086" y="216" width="272" height="134" rx="10" ry="10" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.4" />
+<text fill="#0f172a" font-size="16" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="start"><tspan x="1100" y="246.7">Review Agent</tspan></text>
+<rect x="1284" y="230" width="58" height="22" rx="6" ry="6" fill="#d1fae5" stroke="#d1fae5" stroke-width="1" />
+<text fill="#047857" font-size="11" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="middle"><tspan x="1313.0" y="245.3">Beta</tspan></text>
+<text fill="#334155" font-size="13" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="500" text-anchor="start"><tspan x="1100" y="280.0">製品意図・過去の決定・重複作業</tspan><tspan x="1100" y="300.1">まで検証（3,913 PR 評価済）</tspan></text>
+<rect x="1086" y="362" width="272" height="134" rx="10" ry="10" fill="#ffffff" stroke="#6ee7b7" stroke-width="1.4" />
+<text fill="#0f172a" font-size="16" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="start"><tspan x="1100" y="392.7">Diffs / Mobile Diffs</tspan></text>
+<rect x="1284" y="376" width="58" height="22" rx="6" ry="6" fill="#dcfce7" stroke="#dcfce7" stroke-width="1" />
+<text fill="#166534" font-size="11" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="middle"><tspan x="1313.0" y="391.3">提供中</tspan></text>
+<text fill="#334155" font-size="13" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="500" text-anchor="start"><tspan x="1100" y="426.0">Guided Reviews・Stacked PR</tspan><tspan x="1100" y="446.1">スマホで承認・差し戻し完結</tspan></text>
+<line x1="208.0" y1="580" x2="208.0" y2="542" stroke="#d97706" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#arr-d97706)" />
+<line x1="546.0" y1="580" x2="546.0" y2="542" stroke="#d97706" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#arr-d97706)" />
+<line x1="884.0" y1="580" x2="884.0" y2="542" stroke="#d97706" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#arr-d97706)" />
+<line x1="1222.0" y1="580" x2="1222.0" y2="542" stroke="#d97706" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#arr-d97706)" />
+<rect x="32" y="582" width="1376" height="142" rx="16" ry="16" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.8" />
+<rect x="54" y="600" width="172" height="32" rx="6" ry="6" fill="#d97706" stroke="#d97706" stroke-width="1" />
+<text fill="#ffffff" font-size="14" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="middle"><tspan x="140.0" y="621.5">Automation Layer</tspan></text>
+<text fill="#92400e" font-size="13" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="600" text-anchor="start"><tspan x="54" y="656.0">全工程の裏側で</tspan><tspan x="54" y="675.5">継続的に稼働</tspan></text>
+<rect x="250" y="598" width="362" height="110" rx="10" ry="10" fill="#ffffff" stroke="#f59e0b" stroke-width="1.4" />
+<text fill="#0f172a" font-size="15" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="start"><tspan x="268" y="625.8">Automations（旧 Loops）</tspan></text>
+<rect x="542" y="610" width="56" height="22" rx="6" ry="6" fill="#dcfce7" stroke="#dcfce7" stroke-width="1" />
+<text fill="#166534" font-size="11" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="middle"><tspan x="570.0" y="625.3">提供中</tspan></text>
+<text fill="#334155" font-size="12.5" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="500" text-anchor="start"><tspan x="268" y="657.5">自然言語で定期・イベント駆動ワークフローを定義</tspan><tspan x="268" y="676.9">Slack / GitHub / Webhook 連携・Dry Runs 対応</tspan></text>
+<rect x="632" y="598" width="362" height="110" rx="10" ry="10" fill="#ffffff" stroke="#f59e0b" stroke-width="1.4" />
+<text fill="#0f172a" font-size="15" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="start"><tspan x="650" y="625.8">Autopilot</tspan></text>
+<rect x="894" y="610" width="86" height="22" rx="6" ry="6" fill="#fef3c7" stroke="#fef3c7" stroke-width="1" />
+<text fill="#92400e" font-size="11" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="middle"><tspan x="937.0" y="625.3">Coming soon</tspan></text>
+<text fill="#334155" font-size="12.5" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="500" text-anchor="start"><tspan x="650" y="657.5">Triage・Projects・Code review を</tspan><tspan x="650" y="676.9">手動フォローなしで進める既製ワークフロー</tspan></text>
+<rect x="1014" y="598" width="362" height="110" rx="10" ry="10" fill="#ffffff" stroke="#f59e0b" stroke-width="1.4" />
+<text fill="#0f172a" font-size="15" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="start"><tspan x="1032" y="625.8">MCP / Releases / Integrations</tspan></text>
+<rect x="1306" y="610" width="56" height="22" rx="6" ry="6" fill="#dcfce7" stroke="#dcfce7" stroke-width="1" />
+<text fill="#166534" font-size="11" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="700" text-anchor="middle"><tspan x="1334.0" y="625.3">提供中</tspan></text>
+<text fill="#334155" font-size="12.5" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', -apple-system, sans-serif" font-weight="500" text-anchor="start"><tspan x="1032" y="657.5">Team-scoped MCP・Figma MCP・CI/CD（Releases）</tspan><tspan x="1032" y="676.9">GitHub / GitLab と双方向同期して本番まで接続</tspan></text>
+</svg>
