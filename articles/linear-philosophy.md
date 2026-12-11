@@ -3,7 +3,7 @@ title: "Linear の思想と哲学"
 emoji: "🧭"
 type: "idea"
 topics: ["linear", "ai", "プロダクト開発", "ソフトウェア設計", "デザイン"]
-published: true
+published: false
 ---
 
 2026 年 12 月の [Orbit 2026](https://orbit.linear.app/) で「[The new Linear](https://linear.app/releases/2026)」が発表され、Linear は Issue Tracker から AI 時代の統合開発システムへ大きく姿を変えました。一見すると急激な方針転換に見えます。けれど創業時から掲げている **[The Linear Method](https://linear.app/method)** を読み返すと、根底の哲学は 1 ミリもブレていないことが分かります。
@@ -62,7 +62,7 @@ The Linear Method は理念だけで終わらず、現場の具体的な開発�
 
 ## 2026 年の大変革 — 形は変わったが、哲学は変わっていない
 
-2026 年、Linear は AI エージェント時代に合わせて大きく姿を変えました。3 月に「[Issue tracking is dead](https://linear.app/next)」、4 月に「[Output isn't design](https://linear.app/now/output-isn-t-design)」を公開し、「[Self-driving SaaS](https://linear.app/now/self-driving-saas)」の構想を推し進めています。12 月の [The new Linear](https://linear.app/releases/2026) ではついに Issue Tracker の枠を超えました（機能詳細は [Orbit 2026 まとめ](https://zenn.dev/kazu_42/articles/linear-orbit-2026-report) を参照）。
+2026 年、Linear は AI エージェント時代に合わせて大きく姿を変えました。3 月に「[Issue tracking is dead](https://linear.app/next)」、4 月に「[Output isn't design](https://linear.app/now/output-isn-t-design)」を公開し、「[Self-driving SaaS](https://linear.app/now/self-driving-saas)」の構想を推し進めています。12 月の [The new Linear](https://linear.app/releases/2026) ではついに Issue Tracker の枠を超えました（機能詳細は [Orbit 2026 まとめ](https://zenn.dev/kazu42/articles/linear-orbit-2026-report) を参照）。
 
 一見すると別物へのピボットに見えます。しかし創業期の原則と並べてみると、芯は 1 本の線でつながっています。
 
@@ -101,4 +101,4 @@ AI エージェントは読心術師ではありません。顧客の声、過�
 - [Output isn't design](https://linear.app/now/output-isn-t-design)
 - [Design is more than code](https://linear.app/now/design-is-more-than-code)
 - [Introducing the new Linear](https://linear.app/releases/2026)
-- [Linear 年次カンファレンス「Orbit 2026」まとめ（自記事）](https://zenn.dev/kazu_42/articles/linear-orbit-2026-report)
+- [Linear 年次カンファレンス「Orbit 2026」まとめ（自記事）](https://zenn.dev/kazu42/articles/linear-orbit-2026-report)
